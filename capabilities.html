@@ -9,11 +9,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=8">
+<link rel="stylesheet" href="assets/site.css?v=9">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<nav class="nav" id="nav">
+<nav aria-label="Main" class="nav" id="nav">
   <div class="wrap nav-inner">
     <a href="index.html" class="brand" aria-label="P Chak Consulting home">
       <img src="assets/mark.png" alt="" width="38" height="38">
@@ -41,6 +42,7 @@
   <a href="contracting.html"><span>Contracting</span><span class="mono">06</span></a>
   <a href="contact.html"><span>Contact</span><span class="mono">07</span></a>
 </div>
+<main id="main" tabindex="-1">
 
 <header class="page-hero">
   <div class="ph-bg"></div><div class="ph-grid"></div>
@@ -80,7 +82,7 @@
           <span class="mono">Defend</span>
         </div>
         <div class="dom-main rv rv-d1">
-          <h3>Cybersecurity</h3>
+          <h3 aria-level="2">Cybersecurity</h3>
           <p>Safeguard your digital assets with threat-informed defense. We assess, harden, monitor, and prepare your environment against an evolving adversary landscape — so your mission keeps <strong>peace of mind in an ever-changing digital world.</strong> Our security engineering follows a simple doctrine: assume contest, design for resilience, verify continuously.</p>
           <div class="chips">
             <span>Risk & Vulnerability Assessment</span><span>Network Hardening</span><span>Security Monitoring</span>
@@ -99,8 +101,8 @@
           <span class="mono">Modernize</span>
         </div>
         <div class="dom-main rv rv-d1">
-          <h3>IT Solutions</h3>
-          <p>Transform your enterprise with cutting-edge technology. We design, build, and integrate the systems organizations run on — <strong>cloud, infrastructure, data, and custom software</strong> — backed by authorized partnerships with Microsoft, Dell, IBM, Lenovo, Motorola, and Cisco that pair engineering with tier-one supply.</p>
+          <h3 aria-level="2">IT Solutions</h3>
+          <p>Transform your enterprise with cutting-edge technology. We design, build, and integrate the systems organizations run on — <strong>cloud, infrastructure, data, and custom software</strong> — backed by authorized partnerships with Microsoft, IBM, Lenovo, Motorola, and Cisco that pair engineering with tier-one supply.</p>
           <div class="chips">
             <span>Custom Software Development</span><span>Systems Design & Integration</span><span>Cloud & Hosting Infrastructure</span>
             <span>Data Processing & Management</span><span>IT Hardware Supply</span><span>Computer Training</span>
@@ -118,7 +120,7 @@
           <span class="mono">Optimize</span>
         </div>
         <div class="dom-main rv rv-d1">
-          <h3>Industrial Innovation</h3>
+          <h3 aria-level="2">Industrial Innovation</h3>
           <p>Process automation and smart-manufacturing optimization that raises throughput, tightens tolerances, and cuts operational cost. We bring <strong>industrial process discipline</strong> to plants, facilities, and infrastructure — including power and communication line construction support.</p>
           <div class="chips">
             <span>Process Automation</span><span>Smart Manufacturing</span><span>Industrial Process Optimization</span>
@@ -136,7 +138,7 @@
           <span class="mono">Equip</span>
         </div>
         <div class="dom-main rv rv-d1">
-          <h3>Defense Technologies</h3>
+          <h3 aria-level="2">Defense Technologies</h3>
           <p>Advanced solutions that strengthen force readiness — and the delivered past performance to prove it. Through <strong>DLA Land and Maritime</strong>, we have supplied qualified hardware to specification with full traceability: retaining straps for Land Supply and pressure switches for Electrical Devices. We understand DoD procurement because we perform in it.</p>
           <div class="chips">
             <span>Defense Hardware Supply</span><span>DLA / DIBBS Fulfillment</span><span>Electrical & Electronic Components</span>
@@ -154,7 +156,7 @@
           <span class="mono">Elevate</span>
         </div>
         <div class="dom-main rv rv-d1">
-          <h3>Aerospace Engineering</h3>
+          <h3 aria-level="2">Aerospace Engineering</h3>
           <p>Design, manufacturing, and propulsion-system expertise supporting airworthy platforms from concept through sustainment. We serve aerospace primes and operators with <strong>engineering support that respects the physics and the paperwork</strong> — because in this domain, both decide airworthiness.</p>
           <div class="chips">
             <span>Design & Analysis Support</span><span>Manufacturing Engineering</span><span>Propulsion Systems Support</span>
@@ -172,7 +174,7 @@
           <span class="mono">Orbit</span>
         </div>
         <div class="dom-main rv rv-d1">
-          <h3>Space Systems</h3>
+          <h3 aria-level="2">Space Systems</h3>
           <p>Satellite technologies and mission-critical systems built to survive the hardest environment there is. We support space programs with <strong>component supply, systems engineering, and ground-segment IT</strong> — where a single failure point is measured in mission loss, not maintenance tickets.</p>
           <div class="chips">
             <span>Satellite Technology Support</span><span>Mission-Critical Systems</span><span>Ground Segment IT</span>
@@ -190,7 +192,7 @@
           <span class="mono">Sustain</span>
         </div>
         <div class="dom-main rv rv-d1">
-          <h3>Commercial & Logistics</h3>
+          <h3 aria-level="2">Commercial & Logistics</h3>
           <p>Strategic market solutions plus the operational services that keep enterprises moving. Our commercial division spans <strong>logistics, transportation support, equipment rental, and facility services</strong> — the unglamorous work that missions quietly depend on, delivered with the same discipline as our engineering.</p>
           <div class="chips">
             <span>Freight & Transportation Support</span><span>Equipment & Vehicle Rental</span><span>Facility & Building Services</span>
@@ -208,7 +210,7 @@
           <span class="mono">Control</span>
         </div>
         <div class="dom-main rv rv-d1">
-          <h3>Fluid Control Products</h3>
+          <h3 aria-level="2">Fluid Control Products</h3>
           <p>Field-proven pressure-relief valves and fluid-control hardware for the most demanding industrial applications. Every unit is <strong>selected and specified against your actual operating conditions</strong> — pressure class, media, temperature envelope, and duty cycle — with inspection documentation included.</p>
           <div class="chips">
             <span>Pressure Relief Valves</span><span>Application Engineering</span><span>Severe-Duty Specification</span>
@@ -227,8 +229,8 @@
 <section class="sec-tight" style="border-top:1px solid var(--line)">
   <div class="wrap grid-2" style="align-items:center">
     <div class="rv">
-      <span class="kicker mono" style="color:var(--red);display:flex;align-items:center;gap:.9rem;margin-bottom:1.2rem"><span class="tick"></span>Commercial Service Line</span>
-      <h3 style="font-family:var(--font-d);font-size:clamp(1.35rem,2.4vw,1.9rem);font-weight:600;line-height:1.3">Finance Data Integration &amp; FP&amp;A Dashboards</h3>
+      <span class="kicker mono" style="color:var(--red-text);display:flex;align-items:center;gap:.9rem;margin-bottom:1.2rem"><span class="tick"></span>Commercial Service Line</span>
+      <h3 aria-level="2" style="font-family:var(--font-d);font-size:clamp(1.35rem,2.4vw,1.9rem);font-weight:600;line-height:1.3">Finance Data Integration &amp; FP&amp;A Dashboards</h3>
       <p style="color:var(--mut);margin-top:.9rem;max-width:56ch">Datarails implementation, ERP and CRM integrations, data mapping and financial dashboards for finance teams — Excel-friendly planning without months of manual consolidation.</p>
     </div>
     <div class="rv rv-d1">
@@ -250,8 +252,9 @@
   </div>
 </section>
 
+</main>
 <footer>
-  <div class="big-word">P CHAK CONSULTING</div>
+  <div aria-hidden="true" class="big-word" data-t="P CHAK CONSULTING"></div>
   <div class="wrap foot-top">
     <div class="foot-brand">
       <a href="index.html" class="brand">
@@ -292,7 +295,7 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=8"></script>
+<script src="assets/site.js?v=9"></script>
 <script src="assets/heroviz.js?v=1" defer></script>
 </body>
 </html>

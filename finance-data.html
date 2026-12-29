@@ -9,25 +9,25 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=8">
+<link rel="stylesheet" href="assets/site.css?v=9">
 <style>
 .spec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
 .spec{background:var(--ink);padding:2rem 1.8rem;transition:background .4s}
 .spec:hover{background:var(--ink-3)}
-.spec .mono{color:var(--red);display:block;margin-bottom:.8rem}
+.spec .mono{color:var(--red-text);display:block;margin-bottom:.8rem}
 .spec h4{font-family:var(--font-d);font-size:1.08rem;font-weight:600;margin-bottom:.5rem}
 .spec p{font-size:.86rem;color:var(--mut)}
 .spec .sic{display:block;width:38px;height:38px;margin-bottom:1.1rem}
 .spec .sic svg{width:100%;height:100%;fill:none;stroke:var(--red);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .ctx-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(3rem,6vw,7rem);align-items:start}
 .ctx-grid .statement{font-family:var(--font-d);font-size:clamp(1.5rem,2.7vw,2.3rem);line-height:1.3;font-weight:500;letter-spacing:-.015em}
-.ctx-grid .statement em{font-style:normal;color:var(--red)}
+.ctx-grid .statement em{font-style:normal;color:var(--red-text)}
 .ctx-grid .body{color:var(--mut);display:flex;flex-direction:column;gap:1.4rem;font-size:1.02rem}
 .ctx-grid .body strong{color:var(--paper)}
 .eng-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
 .eng{background:var(--ink);padding:2.4rem 2rem;transition:background .4s;display:flex;flex-direction:column}
 .eng:hover{background:var(--ink-3)}
-.eng .mono{color:var(--red);display:block;margin-bottom:1rem}
+.eng .mono{color:var(--red-text);display:block;margin-bottom:1rem}
 .eng h4{font-family:var(--font-d);font-size:1.3rem;font-weight:600;margin-bottom:.7rem}
 .eng p{font-size:.9rem;color:var(--mut);line-height:1.7}
 .eng ul{list-style:none;margin-top:1.2rem;display:flex;flex-direction:column;gap:.55rem}
@@ -37,7 +37,7 @@
 .timeline-note b{color:var(--paper);font-weight:600}
 .demo-band{border:1px solid var(--line);border-left:3px solid var(--red);background:var(--white);padding:2.6rem clamp(1.6rem,4vw,3.2rem);display:flex;align-items:center;justify-content:space-between;gap:2.5rem;flex-wrap:wrap}
 .demo-band h3{font-family:var(--font-d);font-size:clamp(1.3rem,2.2vw,1.8rem);font-weight:600;letter-spacing:-.015em;margin-bottom:.5rem}
-.demo-band h3 em{font-style:normal;color:var(--red)}
+.demo-band h3 em{font-style:normal;color:var(--red-text)}
 .demo-band p{font-size:.95rem;color:var(--mut);max-width:52ch}
 .span2{grid-column:span 2}
 @media(max-width:900px){.span2{grid-column:auto}.spec-grid{grid-template-columns:1fr}.ctx-grid{grid-template-columns:1fr}.eng-grid{grid-template-columns:1fr}}
@@ -45,8 +45,9 @@
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<nav class="nav" id="nav">
+<nav aria-label="Main" class="nav" id="nav">
   <div class="wrap nav-inner">
     <a href="index.html" class="brand" aria-label="P Chak Consulting home">
       <img src="assets/mark.png" alt="" width="38" height="38">
@@ -74,6 +75,7 @@
   <a href="contracting.html"><span>Contracting</span><span class="mono">06</span></a>
   <a href="contact.html"><span>Contact</span><span class="mono">07</span></a>
 </div>
+<main id="main" tabindex="-1">
 
 <header class="page-hero">
   <div class="ph-bg"></div><div class="ph-grid"></div>
@@ -123,12 +125,12 @@
       </div>
     </div>
     <div class="spec-grid rv">
-      <div class="spec"><span class="sic"><svg viewBox="0 0 44 44"><rect x="6" y="8" width="32" height="28" rx="1"/><path d="M6 16h32M17 16v20M28 16v20M6 26h32"/></svg></span><span class="mono">S.01</span><h4>Datarails Implementation</h4><p>Full setup and configuration: connecting your existing Excel models, structuring the data layer, and consolidating actuals across multiple entities.</p></div>
-      <div class="spec"><span class="sic"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="4"/><circle cx="8" cy="10" r="3"/><circle cx="36" cy="10" r="3"/><circle cx="8" cy="34" r="3"/><circle cx="36" cy="34" r="3"/><path d="M11 12l8 7M33 12l-8 7M11 32l8-7M33 32l-8-7"/></svg></span><span class="mono">S.02</span><h4>System Integrations</h4><p>ERP and accounting (NetSuite, Sage Intacct, QuickBooks, Xero, SAP, Microsoft Dynamics, Oracle), CRM (Salesforce, HubSpot), HRIS and payroll (Workday and others), banking and billing data, plus Excel and CSV uploads where no connector exists.</p></div>
-      <div class="spec"><span class="sic"><svg viewBox="0 0 44 44"><path d="M8 12h12M8 22h12M8 32h12"/><path d="M24 12c6 0 6 10 12 10M24 32c6 0 6-10 12-10"/><circle cx="38" cy="22" r="2.5"/></svg></span><span class="mono">S.03</span><h4>Data Mapping &amp; Reconciliation</h4><p>Chart-of-accounts mapping, multi-currency and intercompany rules, and reconciliation against the general ledger — so the connected numbers tie out before anyone relies on them.</p></div>
-      <div class="spec"><span class="sic"><svg viewBox="0 0 44 44"><path d="M8 36h28"/><rect x="10" y="22" width="5" height="14"/><rect x="19" y="14" width="5" height="22"/><rect x="28" y="8" width="5" height="28"/></svg></span><span class="mono">S.04</span><h4>Financial Dashboards &amp; Reporting</h4><p>P&amp;L, budget vs. actual, cash flow, headcount, and KPI dashboards — through to board packs your leadership team actually opens.</p></div>
-      <div class="spec"><span class="sic"><svg viewBox="0 0 44 44"><rect x="7" y="9" width="30" height="28" rx="1"/><path d="M7 17h30M15 9V5M29 9V5"/><circle cx="27" cy="27" r="6"/><path d="M27 24v3l2 2"/></svg></span><span class="mono">S.05</span><h4>Month-End Support</h4><p>Hands-on help keeping consolidations, refreshes, and reports running through the close — until your team runs the process confidently on its own.</p></div>
-      <div class="spec"><span class="sic"><svg viewBox="0 0 44 44"><path d="M22 6l16 8-16 8L6 14l16-8z"/><path d="M6 22l16 8 16-8M6 30l16 8 16-8"/></svg></span><span class="mono">S.06</span><h4>Other FP&amp;A &amp; BI Tools</h4><p>The same implementation discipline applied to Vena, Cube, Planful, Power BI, and Tableau — we fit the tool to your stack, not the other way around.</p></div>
+      <div class="spec"><span class="sic"><svg viewBox="0 0 44 44"><rect x="6" y="8" width="32" height="28" rx="1"/><path d="M6 16h32M17 16v20M28 16v20M6 26h32"/></svg></span><span class="mono">S.01</span><h4 aria-level="3">Datarails Implementation</h4><p>Full setup and configuration: connecting your existing Excel models, structuring the data layer, and consolidating actuals across multiple entities.</p></div>
+      <div class="spec"><span class="sic"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="4"/><circle cx="8" cy="10" r="3"/><circle cx="36" cy="10" r="3"/><circle cx="8" cy="34" r="3"/><circle cx="36" cy="34" r="3"/><path d="M11 12l8 7M33 12l-8 7M11 32l8-7M33 32l-8-7"/></svg></span><span class="mono">S.02</span><h4 aria-level="3">System Integrations</h4><p>ERP and accounting (NetSuite, Sage Intacct, QuickBooks, Xero, SAP, Microsoft Dynamics, Oracle), CRM (Salesforce, HubSpot), HRIS and payroll (Workday and others), banking and billing data, plus Excel and CSV uploads where no connector exists.</p></div>
+      <div class="spec"><span class="sic"><svg viewBox="0 0 44 44"><path d="M8 12h12M8 22h12M8 32h12"/><path d="M24 12c6 0 6 10 12 10M24 32c6 0 6-10 12-10"/><circle cx="38" cy="22" r="2.5"/></svg></span><span class="mono">S.03</span><h4 aria-level="3">Data Mapping &amp; Reconciliation</h4><p>Chart-of-accounts mapping, multi-currency and intercompany rules, and reconciliation against the general ledger — so the connected numbers tie out before anyone relies on them.</p></div>
+      <div class="spec"><span class="sic"><svg viewBox="0 0 44 44"><path d="M8 36h28"/><rect x="10" y="22" width="5" height="14"/><rect x="19" y="14" width="5" height="22"/><rect x="28" y="8" width="5" height="28"/></svg></span><span class="mono">S.04</span><h4 aria-level="3">Financial Dashboards &amp; Reporting</h4><p>P&amp;L, budget vs. actual, cash flow, headcount, and KPI dashboards — through to board packs your leadership team actually opens.</p></div>
+      <div class="spec"><span class="sic"><svg viewBox="0 0 44 44"><rect x="7" y="9" width="30" height="28" rx="1"/><path d="M7 17h30M15 9V5M29 9V5"/><circle cx="27" cy="27" r="6"/><path d="M27 24v3l2 2"/></svg></span><span class="mono">S.05</span><h4 aria-level="3">Month-End Support</h4><p>Hands-on help keeping consolidations, refreshes, and reports running through the close — until your team runs the process confidently on its own.</p></div>
+      <div class="spec"><span class="sic"><svg viewBox="0 0 44 44"><path d="M22 6l16 8-16 8L6 14l16-8z"/><path d="M6 22l16 8 16-8M6 30l16 8 16-8"/></svg></span><span class="mono">S.06</span><h4 aria-level="3">Other FP&amp;A &amp; BI Tools</h4><p>The same implementation discipline applied to Vena, Cube, Planful, Power BI, and Tableau — we fit the tool to your stack, not the other way around.</p></div>
     </div>
   </div>
 </section>
@@ -158,14 +160,14 @@
       </div>
     </div>
     <div class="spec-grid rv">
-      <a class="spec" href="datarails.html" style="text-decoration:none;color:inherit"><span class="mono">P.01</span><h4>Datarails</h4><p>End-to-end Datarails setup, connectors, consolidation and Excel-native dashboards.</p></a>
-      <a class="spec" href="netsuite.html" style="text-decoration:none;color:inherit"><span class="mono">P.02</span><h4>NetSuite</h4><p>Integrations, reporting, multi-subsidiary consolidation, health checks and migration.</p></a>
-      <a class="spec" href="business-central.html" style="text-decoration:none;color:inherit"><span class="mono">P.03</span><h4>Business Central</h4><p>Integrations, Power BI reporting, multi-company consolidation and migration.</p></a>
-      <a class="spec" href="cube.html" style="text-decoration:none;color:inherit"><span class="mono">P.04</span><h4>Cube</h4><p>Spreadsheet-native FP&amp;A: source connections, data mapping and planning models.</p></a>
-      <a class="spec" href="vena.html" style="text-decoration:none;color:inherit"><span class="mono">P.05</span><h4>Vena</h4><p>Excel-native planning: ERP integrations, templates, consolidation and reporting.</p></a>
-      <a class="spec" href="planful.html" style="text-decoration:none;color:inherit"><span class="mono">P.06</span><h4>Planful</h4><p>Integrations, data mapping, planning, consolidation and reporting.</p></a>
-      <a class="spec" href="adaptive-planning.html" style="text-decoration:none;color:inherit"><span class="mono">P.07</span><h4>Adaptive Planning</h4><p>Driver-based models, ERP integrations, data mapping and reporting.</p></a>
-      <a class="spec span2" href="contact.html" style="text-decoration:none;color:inherit"><span class="mono">P.08</span><h4>Another platform?</h4><p>Power BI, Tableau, Sage Intacct, QuickBooks, Xero and more. Tell us what you use and we will tell you how we would approach it.</p></a>
+      <a class="spec" href="datarails.html" style="text-decoration:none;color:inherit"><span class="mono">P.01</span><h4 aria-level="3">Datarails</h4><p>End-to-end Datarails setup, connectors, consolidation and Excel-native dashboards.</p></a>
+      <a class="spec" href="netsuite.html" style="text-decoration:none;color:inherit"><span class="mono">P.02</span><h4 aria-level="3">NetSuite</h4><p>Integrations, reporting, multi-subsidiary consolidation, health checks and migration.</p></a>
+      <a class="spec" href="business-central.html" style="text-decoration:none;color:inherit"><span class="mono">P.03</span><h4 aria-level="3">Business Central</h4><p>Integrations, Power BI reporting, multi-company consolidation and migration.</p></a>
+      <a class="spec" href="cube.html" style="text-decoration:none;color:inherit"><span class="mono">P.04</span><h4 aria-level="3">Cube</h4><p>Spreadsheet-native FP&amp;A: source connections, data mapping and planning models.</p></a>
+      <a class="spec" href="vena.html" style="text-decoration:none;color:inherit"><span class="mono">P.05</span><h4 aria-level="3">Vena</h4><p>Excel-native planning: ERP integrations, templates, consolidation and reporting.</p></a>
+      <a class="spec" href="planful.html" style="text-decoration:none;color:inherit"><span class="mono">P.06</span><h4 aria-level="3">Planful</h4><p>Integrations, data mapping, planning, consolidation and reporting.</p></a>
+      <a class="spec" href="adaptive-planning.html" style="text-decoration:none;color:inherit"><span class="mono">P.07</span><h4 aria-level="3">Adaptive Planning</h4><p>Driver-based models, ERP integrations, data mapping and reporting.</p></a>
+      <a class="spec span2" href="contact.html" style="text-decoration:none;color:inherit"><span class="mono">P.08</span><h4 aria-level="3">Another platform?</h4><p>Power BI, Tableau, Sage Intacct, QuickBooks, Xero and more. Tell us what you use and we will tell you how we would approach it.</p></a>
     </div>
   </div>
 </section>
@@ -213,9 +215,9 @@
       </div>
     </div>
     <div class="eng-grid rv">
-      <div class="eng"><span class="mono">E.01</span><h4>Paid Discovery</h4><p>A short, fixed-fee engagement that maps your systems, defines the dashboards, and produces a firm implementation quote.</p><ul><li>Systems &amp; reporting review</li><li>Data-mapping plan</li><li>Dashboard specifications</li><li>Fixed implementation quote</li></ul></div>
-      <div class="eng"><span class="mono">E.02</span><h4>Implementation</h4><p>A fixed-scope project delivering the connected platform: integrations, mapping, validated data, and the agreed dashboards.</p><ul><li>Fixed scope, fixed price</li><li>Integrations &amp; mapping</li><li>Ledger-reconciled data</li><li>Dashboards, training, runbook</li></ul></div>
-      <div class="eng"><span class="mono">E.03</span><h4>Ongoing Support</h4><p>A monthly arrangement that keeps the system healthy: month-end assistance, new reports, new integrations as your stack evolves.</p><ul><li>Month-end close support</li><li>Report &amp; dashboard changes</li><li>New system connections</li><li>Named point of contact</li></ul></div>
+      <div class="eng"><span class="mono">E.01</span><h4 aria-level="3">Paid Discovery</h4><p>A short, fixed-fee engagement that maps your systems, defines the dashboards, and produces a firm implementation quote.</p><ul><li>Systems &amp; reporting review</li><li>Data-mapping plan</li><li>Dashboard specifications</li><li>Fixed implementation quote</li></ul></div>
+      <div class="eng"><span class="mono">E.02</span><h4 aria-level="3">Implementation</h4><p>A fixed-scope project delivering the connected platform: integrations, mapping, validated data, and the agreed dashboards.</p><ul><li>Fixed scope, fixed price</li><li>Integrations &amp; mapping</li><li>Ledger-reconciled data</li><li>Dashboards, training, runbook</li></ul></div>
+      <div class="eng"><span class="mono">E.03</span><h4 aria-level="3">Ongoing Support</h4><p>A monthly arrangement that keeps the system healthy: month-end assistance, new reports, new integrations as your stack evolves.</p><ul><li>Month-end close support</li><li>Report &amp; dashboard changes</li><li>New system connections</li><li>Named point of contact</li></ul></div>
     </div>
   </div>
 </section>
@@ -224,11 +226,11 @@
 <section class="sec-tight">
   <div class="wrap grid-2">
     <div class="rv">
-      <span class="kicker mono" style="color:var(--red);display:flex;align-items:center;gap:.9rem;margin-bottom:1.2rem"><span class="tick"></span>Who It's For</span>
+      <span class="kicker mono" style="color:var(--red-text);display:flex;align-items:center;gap:.9rem;margin-bottom:1.2rem"><span class="tick"></span>Who It's For</span>
       <p style="font-family:var(--font-d);font-size:clamp(1.2rem,2vw,1.6rem);line-height:1.45;font-weight:500;max-width:34ch">Finance teams, CFOs, FP&amp;A leaders and global capability centers (GCCs) that want Excel-friendly planning and reliable reporting — without months of manual consolidation.</p>
     </div>
     <div class="rv rv-d1">
-      <span class="kicker mono" style="color:var(--red);display:flex;align-items:center;gap:.9rem;margin-bottom:1.2rem"><span class="tick"></span>Typical Signals</span>
+      <span class="kicker mono" style="color:var(--red-text);display:flex;align-items:center;gap:.9rem;margin-bottom:1.2rem"><span class="tick"></span>Typical Signals</span>
       <div class="chips"><span>Multi-entity consolidation</span><span>Week-long month-ends</span><span>Budget vs. actual in email threads</span><span>Board packs built by hand</span><span>Five systems, no single truth</span></div>
     </div>
   </div>
@@ -278,8 +280,9 @@
   </div>
 </section>
 
+</main>
 <footer>
-  <div class="big-word">P CHAK CONSULTING</div>
+  <div aria-hidden="true" class="big-word" data-t="P CHAK CONSULTING"></div>
   <div class="wrap foot-top">
     <div class="foot-brand">
       <a href="index.html" class="brand">
@@ -323,7 +326,7 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=8"></script>
+<script src="assets/site.js?v=9"></script>
 <script src="assets/heroviz.js?v=1" defer></script>
 <script src="assets/flowviz.js?v=2" defer></script>
 </body>

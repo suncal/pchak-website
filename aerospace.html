@@ -9,25 +9,26 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=8">
+<link rel="stylesheet" href="assets/site.css?v=9">
 <style>
 .spec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
 .spec{background:var(--ink);padding:2rem 1.8rem;transition:background .4s}
 .spec:hover{background:var(--ink-3)}
-.spec .mono{color:var(--red);display:block;margin-bottom:.8rem}
+.spec .mono{color:var(--red-text);display:block;margin-bottom:.8rem}
 .spec h4{font-family:var(--font-d);font-size:1.08rem;font-weight:600;margin-bottom:.5rem}
 .spec p{font-size:.86rem;color:var(--mut)}
 .ctx-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(3rem,6vw,7rem);align-items:start}
 .ctx-grid .statement{font-family:var(--font-d);font-size:clamp(1.5rem,2.7vw,2.3rem);line-height:1.3;font-weight:500;letter-spacing:-.015em}
-.ctx-grid .statement em{font-style:normal;color:var(--red)}
+.ctx-grid .statement em{font-style:normal;color:var(--red-text)}
 .ctx-grid .body{color:var(--mut);display:flex;flex-direction:column;gap:1.4rem;font-size:1.02rem}
 .ctx-grid .body strong{color:var(--paper)}
 @media(max-width:900px){.spec-grid{grid-template-columns:1fr}.ctx-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<nav class="nav" id="nav">
+<nav aria-label="Main" class="nav" id="nav">
   <div class="wrap nav-inner">
     <a href="index.html" class="brand" aria-label="P Chak Consulting home">
       <img src="assets/mark.png" alt="" width="38" height="38">
@@ -55,6 +56,7 @@
   <a href="contracting.html"><span>Contracting</span><span class="mono">06</span></a>
   <a href="contact.html"><span>Contact</span><span class="mono">07</span></a>
 </div>
+<main id="main" tabindex="-1">
 
 <header class="page-hero">
   <div class="ph-bg"></div><div class="ph-grid"></div>
@@ -100,12 +102,12 @@
       </div>
     </div>
     <div class="spec-grid rv">
-      <div class="spec"><span class="mono">S.01</span><h4>Design & Analysis Support</h4><p>Engineering support for structures and systems — CAD, documentation, and analysis assistance under your configuration control.</p></div>
-      <div class="spec"><span class="mono">S.02</span><h4>Manufacturing Engineering</h4><p>Producibility, process planning, and inspection planning — turning engineering intent into repeatable production reality.</p></div>
-      <div class="spec"><span class="mono">S.03</span><h4>Propulsion System Support</h4><p>Support services around propulsion components and test documentation — where tolerances are tightest and paperwork is thickest.</p></div>
-      <div class="spec"><span class="mono">S.04</span><h4>Component Sourcing</h4><p>Aerospace-grade parts through authorized channels with full traceability — certs, lot control, and counterfeit avoidance as standard.</p></div>
-      <div class="spec"><span class="mono">S.05</span><h4>Sustainment Engineering</h4><p>Obsolescence management, repair documentation, and configuration support for platforms that must outlive their original suppliers.</p></div>
-      <div class="spec"><span class="mono">S.06</span><h4>Compliance Documentation</h4><p>First-article documentation, conformance records, and data packages built to survive audit — because in aerospace, the record is the product's twin.</p></div>
+      <div class="spec"><span class="mono">S.01</span><h4 aria-level="3">Design & Analysis Support</h4><p>Engineering support for structures and systems — CAD, documentation, and analysis assistance under your configuration control.</p></div>
+      <div class="spec"><span class="mono">S.02</span><h4 aria-level="3">Manufacturing Engineering</h4><p>Producibility, process planning, and inspection planning — turning engineering intent into repeatable production reality.</p></div>
+      <div class="spec"><span class="mono">S.03</span><h4 aria-level="3">Propulsion System Support</h4><p>Support services around propulsion components and test documentation — where tolerances are tightest and paperwork is thickest.</p></div>
+      <div class="spec"><span class="mono">S.04</span><h4 aria-level="3">Component Sourcing</h4><p>Aerospace-grade parts through authorized channels with full traceability — certs, lot control, and counterfeit avoidance as standard.</p></div>
+      <div class="spec"><span class="mono">S.05</span><h4 aria-level="3">Sustainment Engineering</h4><p>Obsolescence management, repair documentation, and configuration support for platforms that must outlive their original suppliers.</p></div>
+      <div class="spec"><span class="mono">S.06</span><h4 aria-level="3">Compliance Documentation</h4><p>First-article documentation, conformance records, and data packages built to survive audit — because in aerospace, the record is the product's twin.</p></div>
     </div>
   </div>
 </section>
@@ -161,7 +163,7 @@
       </div>
       <div class="acc-item">
         <button class="acc-head"><h3><span class="mono">06</span>How does a small firm add value in an industry of giants?</h3><span class="ax"></span></button>
-        <div class="acc-body"><div class="acc-body-in"><p>The primes excel at scale; they're expensive at speed. Focused engineering support, sourcing legwork, documentation packages, obsolescence hunting — this work needs rigor more than headcount, and it suits an agile partner with clean quality culture. Add socioeconomic subcontracting credit, and small suppliers become a strategic component of the primes' own program commitments.</p></div></div>
+        <div class="acc-body"><div class="acc-body-in"><p>The primes excel at scale; they're expensive at speed. Focused engineering support, sourcing legwork, documentation packages, obsolescence hunting — this work needs rigor more than headcount, and it suits an agile partner with clean quality culture. Add small-business subcontracting credit, and small suppliers become a strategic component of the primes' own program commitments.</p></div></div>
       </div>
     </div>
   </div>
@@ -171,12 +173,12 @@
 <section class="sec-tight">
   <div class="wrap grid-2">
     <div class="rv">
-      <span class="kicker mono" style="color:var(--red);display:flex;align-items:center;gap:.9rem;margin-bottom:1.2rem"><span class="tick"></span>Scope of Work</span>
+      <span class="kicker mono" style="color:var(--red-text);display:flex;align-items:center;gap:.9rem;margin-bottom:1.2rem"><span class="tick"></span>Scope of Work</span>
       <div class="chips"><span>Design & Analysis Support</span><span>Manufacturing Engineering</span><span>Propulsion Support</span><span>Component Sourcing</span><span>Sustainment & DMSMS</span><span>First-Article Documentation</span><span>Configuration Support</span><span>Data Packages</span></div>
       <p class="dom-naics" style="margin-top:1.4rem"><b>NAICS</b> 541611 · 334111 · 334118</p>
     </div>
     <div class="rv rv-d1">
-      <span class="kicker mono" style="color:var(--red);display:flex;align-items:center;gap:.9rem;margin-bottom:1.2rem"><span class="tick"></span>Adjacent Domains</span>
+      <span class="kicker mono" style="color:var(--red-text);display:flex;align-items:center;gap:.9rem;margin-bottom:1.2rem"><span class="tick"></span>Adjacent Domains</span>
       <div class="c-rows" style="border-top:1px solid var(--line)">
         <a class="c-row" href="space.html" data-cursor="VIEW"><span class="mono" style="width:auto">ORBIT</span><span style="font-family:var(--font-d);font-weight:500">Space Systems</span></a>
         <a class="c-row" href="defense.html" data-cursor="VIEW"><span class="mono" style="width:auto">EQUIP</span><span style="font-family:var(--font-d);font-weight:500">Defense Technologies</span></a>
@@ -199,8 +201,9 @@
   </div>
 </section>
 
+</main>
 <footer>
-  <div class="big-word">P CHAK CONSULTING</div>
+  <div aria-hidden="true" class="big-word" data-t="P CHAK CONSULTING"></div>
   <div class="wrap foot-top">
     <div class="foot-brand">
       <a href="index.html" class="brand">
@@ -241,7 +244,7 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=8"></script>
+<script src="assets/site.js?v=9"></script>
 <script src="assets/heroviz.js?v=1" defer></script>
 </body>
 </html>

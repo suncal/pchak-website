@@ -9,13 +9,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=8">
+<link rel="stylesheet" href="assets/site.css?v=9">
 <style>
 /* ---- demo dashboard ---- */
-.dash{--s1:#2a78d6;--s2:#eb6834;--s3:#1baf7a;--fav:#2a78d6;--unfav:#d03b3b;--good:#006300;--bad:#b32d2d;
+.dash{--s1:#2468bd;--s2:#b8450f;--s3:#11764f;--fav:#2468bd;--unfav:#d03b3b;--good:#006300;--bad:#b32d2d;
   --grid:#e6e3d9;--axis:#c6c3b6;--demut:rgba(11,15,23,.30)}
 .demo-note{border:1px solid var(--line);border-left:3px solid var(--red);background:#fff;padding:1rem 1.4rem;font-size:.88rem;color:var(--mut);display:flex;gap:.9rem;align-items:baseline;flex-wrap:wrap}
-.demo-note .mono{color:var(--red);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.demo-note .mono{color:var(--red-text);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
 .demo-note b{color:var(--paper);font-weight:600}
 .filters{display:flex;flex-wrap:wrap;gap:1.4rem;align-items:flex-end;margin:1.8rem 0 1.4rem}
 .fgroup .flabel{display:block;font-family:var(--font-m);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:.4rem}
@@ -75,8 +75,9 @@
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<nav class="nav" id="nav">
+<nav aria-label="Main" class="nav" id="nav">
   <div class="wrap nav-inner">
     <a href="index.html" class="brand" aria-label="P Chak Consulting home">
       <img src="assets/mark.png" alt="" width="38" height="38">
@@ -104,6 +105,7 @@
   <a href="contracting.html"><span>Contracting</span><span class="mono">06</span></a>
   <a href="contact.html"><span>Contact</span><span class="mono">07</span></a>
 </div>
+<main id="main" tabindex="-1">
 
 <header class="page-hero">
   <div class="ph-bg"></div><div class="ph-grid"></div>
@@ -162,14 +164,14 @@
     <div class="cards c21">
       <div class="card rv">
         <div class="chead">
-          <div><h3>Revenue — Actual vs <span id="rev-cmp-word">Budget</span></h3><div class="csub">Monthly, USD · <span id="rev-ent-word">Consolidated</span></div></div>
+          <div><h3 aria-level="2">Revenue — Actual vs <span id="rev-cmp-word">Budget</span></h3><div class="csub">Monthly, USD · <span id="rev-ent-word">Consolidated</span></div></div>
           <div class="legend" id="rev-legend"></div>
         </div>
         <div class="vizbox" id="rev-chart"></div>
       </div>
       <div class="card rv rv-d1">
         <div class="chead">
-          <div><h3>Revenue Mix by Region</h3><div class="csub">Share of consolidated revenue, selected period</div></div>
+          <div><h3 aria-level="2">Revenue Mix by Region</h3><div class="csub">Share of consolidated revenue, selected period</div></div>
         </div>
         <div class="mixbar" id="mix-bar" role="img"></div>
         <div class="legend" id="mix-legend" style="margin-top:.9rem"></div>
@@ -180,13 +182,13 @@
     <div class="cards c11">
       <div class="card rv">
         <div class="chead">
-          <div><h3>Operating Expenses by Function</h3><div class="csub">Actual, selected period · <span id="opex-ent-word">Consolidated</span></div></div>
+          <div><h3 aria-level="2">Operating Expenses by Function</h3><div class="csub">Actual, selected period · <span id="opex-ent-word">Consolidated</span></div></div>
         </div>
         <div class="vizbox" id="opex-chart"></div>
       </div>
       <div class="card rv rv-d1">
         <div class="chead">
-          <div><h3>Variance vs <span id="var-cmp-word">Budget</span></h3><div class="csub">Favorable / unfavorable by P&amp;L line, selected period</div></div>
+          <div><h3 aria-level="2">Variance vs <span id="var-cmp-word">Budget</span></h3><div class="csub">Favorable / unfavorable by P&amp;L line, selected period</div></div>
           <div class="legend" id="var-legend"></div>
         </div>
         <div class="vizbox" id="var-chart"></div>
@@ -196,9 +198,9 @@
     <div class="cards" style="grid-template-columns:1fr">
       <div class="card rv">
         <div class="chead">
-          <div><h3>Monthly Detail</h3><div class="csub">The same numbers as the charts above — <span id="tbl-ent-word">Consolidated</span>, vs <span id="tbl-cmp-word">budget</span></div></div>
+          <div><h3 aria-level="2">Monthly Detail</h3><div class="csub">The same numbers as the charts above — <span id="tbl-ent-word">Consolidated</span>, vs <span id="tbl-cmp-word">budget</span></div></div>
         </div>
-        <div class="dtable-wrap">
+        <div class="dtable-wrap" tabindex="0" role="region" aria-label="Scrollable table 1">
           <table class="dtable" id="dtable"></table>
         </div>
       </div>
@@ -221,8 +223,9 @@
   </div>
 </section>
 
+</main>
 <footer>
-  <div class="big-word">P CHAK CONSULTING</div>
+  <div aria-hidden="true" class="big-word" data-t="P CHAK CONSULTING"></div>
   <div class="wrap foot-top">
     <div class="foot-brand">
       <a href="index.html" class="brand">
@@ -268,7 +271,7 @@
 
 <div class="viz-tip" id="viz-tip" role="status" aria-hidden="true"></div>
 
-<script src="assets/site.js?v=8"></script>
+<script src="assets/site.js?v=9"></script>
 <script src="assets/heroviz.js?v=1" defer></script>
 <script>
 (function(){
@@ -280,9 +283,9 @@ var MONTH_NAMES=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','No
 var LABELS=[];(function(){var m=10,y=2024;for(var i=0;i<N;i++){LABELS.push(MONTH_NAMES[m]+" '"+String(y).slice(2));m++;if(m>11){m=0;y++;}}})();
 
 var REGIONS=[
-  {key:'NA',name:'North America',color:'var(--s1)',hex:'#2a78d6',base:2550000,g:0.011,seed:1},
-  {key:'EMEA',name:'EMEA',color:'var(--s2)',hex:'#eb6834',base:1620000,g:0.008,seed:2},
-  {key:'APAC',name:'APAC',color:'var(--s3)',hex:'#1baf7a',base:920000,g:0.016,seed:3}
+  {key:'NA',name:'North America',color:'var(--s1)',hex:'#2468bd',base:2550000,g:0.011,seed:1},
+  {key:'EMEA',name:'EMEA',color:'var(--s2)',hex:'#b8450f',base:1620000,g:0.008,seed:2},
+  {key:'APAC',name:'APAC',color:'var(--s3)',hex:'#11764f',base:920000,g:0.016,seed:3}
 ];
 var OPEX_FN=[
   {key:'sm',name:'Sales & Marketing',share:0.122},
@@ -396,7 +399,7 @@ function sparkline(values,w,h){
   E('polyline',{points:pts.map(function(p){return p[0].toFixed(1)+','+p[1].toFixed(1);}).join(' '),
     fill:'none',stroke:'rgba(11,15,23,.30)','stroke-width':'1.5','stroke-linejoin':'round','stroke-linecap':'round'},svg);
   var last=pts[pts.length-1];
-  E('circle',{cx:last[0].toFixed(1),cy:last[1].toFixed(1),r:'3.4',fill:'#2a78d6',stroke:'#ffffff','stroke-width':'2'},svg);
+  E('circle',{cx:last[0].toFixed(1),cy:last[1].toFixed(1),r:'3.4',fill:'#2468bd',stroke:'#ffffff','stroke-width':'2'},svg);
   return svg;
 }
 function kpiTile(parent,label,value,delta,deltaTxt,upIsGood,sparkVals){
@@ -436,7 +439,7 @@ function renderRevChart(){
   var e=ent(),s=slice();
   var labels=[],act=[],cmp=[];
   for(var i=s.from;i<N;i++){labels.push(LABELS[i]);act.push(e.revA[i]);cmp.push(cmpRevAt(e,i));}
-  var series=[{name:'Actual',hex:'#2a78d6',values:act},{name:cmpWord(),hex:'#eb6834',values:cmp}];
+  var series=[{name:'Actual',hex:'#2468bd',values:act},{name:cmpWord(),hex:'#b8450f',values:cmp}];
   // legend
   var lg=document.getElementById('rev-legend');lg.innerHTML='';
   series.forEach(function(sr){
@@ -577,7 +580,7 @@ function renderOpex(){
     var bw=Math.max((w-labW-valW-10)*(it.a/maxV),3);
     var lbName=narrow&&it.name==='Sales & Marketing'?'Sales & Mktg':it.name;
     txt(E('text',{x:labW-10,y:by+bh/2+4,'text-anchor':'end','font-size':'12','font-family':'Inter, sans-serif',fill:'#0B0F17'},svg),lbName);
-    E('path',{d:barPathRight(labW,by,bw,bh,4),fill:'#2a78d6'},svg);
+    E('path',{d:barPathRight(labW,by,bw,bh,4),fill:'#2468bd'},svg);
     txt(E('text',{x:labW+bw+8,y:by+bh/2+4,'font-size':'12','font-weight':'600','font-family':'Inter, sans-serif',fill:'#0B0F17'},svg),fM(it.a));
     // hit row
     var hit=E('rect',{x:0,y:y,width:w,height:rowH,fill:'transparent',tabindex:'0'},svg);
@@ -587,7 +590,7 @@ function renderOpex(){
       var d=(it.a-it.b)/it.b;
       var r=ev.clientX!=null?{x:ev.clientX,y:ev.clientY}:(function(){var rc=hit.getBoundingClientRect();return {x:rc.left+labW,y:rc.top};})();
       tipShow(r.x,r.y,it.name,[
-        {color:'#2a78d6',name:'Actual',value:fM(it.a)},
+        {color:'#2468bd',name:'Actual',value:fM(it.a)},
         {color:null,name:'Share of opex',value:fPct(it.a/tot)},
         {color:null,name:'vs '+cmpWord().toLowerCase(),value:fPctSign(d)}
       ]);
@@ -621,7 +624,7 @@ function renderVar(){
   rows.push({name:'EBITDA',fav:(revA-cogsA-opxA)-(revC-cogsC-opxC)});
   // legend
   var lg=document.getElementById('var-legend');lg.innerHTML='';
-  [{n:'Favorable',c:'#2a78d6'},{n:'Unfavorable',c:'#d03b3b'}].forEach(function(o){
+  [{n:'Favorable',c:'#2468bd'},{n:'Unfavorable',c:'#d03b3b'}].forEach(function(o){
     var it=H('span',null,lg);
     var sw=H('span','swd',it);sw.style.background=o.c;
     txt(H('span',null,it),o.n);
@@ -639,14 +642,14 @@ function renderVar(){
     var fav=r.fav>=0;
     txt(E('text',{x:labW-10,y:by+bh/2+4,'text-anchor':'end','font-size':'12','font-family':'Inter, sans-serif',fill:'#0B0F17'},svg),r.name);
     var path=fav?barPathRight(cx+1,by,bw,bh,4):barPathLeft(cx-1,by,bw,bh,4);
-    var bar=E('path',{d:path,fill:fav?'#2a78d6':'#d03b3b'},svg);
+    var bar=E('path',{d:path,fill:fav?'#2468bd':'#d03b3b'},svg);
     txt(E('text',{x:fav?cx+bw+8:cx-bw-8,y:by+bh/2+4,'text-anchor':fav?'start':'end','font-size':'11.5','font-weight':'600','font-family':'Inter, sans-serif',fill:'#0B0F17'},svg),fMsign(r.fav));
     var hit=E('rect',{x:0,y:y,width:w,height:rowH,fill:'transparent',tabindex:'0'},svg);
     function show(ev){
       bar.setAttribute('opacity','.78');
       var p=ev.clientX!=null?{x:ev.clientX,y:ev.clientY}:(function(){var rc=hit.getBoundingClientRect();return {x:rc.left+labW,y:rc.top};})();
       tipShow(p.x,p.y,r.name,[
-        {color:fav?'#2a78d6':'#d03b3b',name:fav?'Favorable':'Unfavorable',value:fMsign(r.fav)},
+        {color:fav?'#2468bd':'#d03b3b',name:fav?'Favorable':'Unfavorable',value:fMsign(r.fav)},
         {color:null,name:'vs '+cmpWord().toLowerCase(),value:''}
       ]);
     }

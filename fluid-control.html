@@ -9,25 +9,26 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=8">
+<link rel="stylesheet" href="assets/site.css?v=9">
 <style>
 .spec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
 .spec{background:var(--ink);padding:2rem 1.8rem;transition:background .4s}
 .spec:hover{background:var(--ink-3)}
-.spec .mono{color:var(--red);display:block;margin-bottom:.8rem}
+.spec .mono{color:var(--red-text);display:block;margin-bottom:.8rem}
 .spec h4{font-family:var(--font-d);font-size:1.08rem;font-weight:600;margin-bottom:.5rem}
 .spec p{font-size:.86rem;color:var(--mut)}
 .ctx-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(3rem,6vw,7rem);align-items:start}
 .ctx-grid .statement{font-family:var(--font-d);font-size:clamp(1.5rem,2.7vw,2.3rem);line-height:1.3;font-weight:500;letter-spacing:-.015em}
-.ctx-grid .statement em{font-style:normal;color:var(--red)}
+.ctx-grid .statement em{font-style:normal;color:var(--red-text)}
 .ctx-grid .body{color:var(--mut);display:flex;flex-direction:column;gap:1.4rem;font-size:1.02rem}
 .ctx-grid .body strong{color:var(--paper)}
 @media(max-width:900px){.spec-grid{grid-template-columns:1fr}.ctx-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<nav class="nav" id="nav">
+<nav aria-label="Main" class="nav" id="nav">
   <div class="wrap nav-inner">
     <a href="index.html" class="brand" aria-label="P Chak Consulting home">
       <img src="assets/mark.png" alt="" width="38" height="38">
@@ -55,6 +56,7 @@
   <a href="contracting.html"><span>Contracting</span><span class="mono">06</span></a>
   <a href="contact.html"><span>Contact</span><span class="mono">07</span></a>
 </div>
+<main id="main" tabindex="-1">
 
 <header class="page-hero">
   <div class="ph-bg"></div><div class="ph-grid"></div>
@@ -100,12 +102,12 @@
       </div>
     </div>
     <div class="spec-grid rv">
-      <div class="spec"><span class="mono">S.01</span><h4>Application Engineering</h4><p>Service conditions captured first — pressure, capacity, media, temperature, back-pressure — because the application chooses the valve.</p></div>
-      <div class="spec"><span class="mono">S.02</span><h4>Relief Valve Supply</h4><p>Field-proven pressure relief valves for industrial, energy, and process service — from qualified manufacturers only.</p></div>
-      <div class="spec"><span class="mono">S.03</span><h4>Severe-Duty Specification</h4><p>High-pressure, corrosive, and demanding services matched with appropriate materials, trims, and designs.</p></div>
-      <div class="spec"><span class="mono">S.04</span><h4>Pressure Instrumentation</h4><p>Pressure switches and related instrumentation — the same product family we've delivered to DLA specification.</p></div>
-      <div class="spec"><span class="mono">S.05</span><h4>Inspection & Documentation</h4><p>Incoming verification and complete documentation packages: certs, materials, test records — the paper trail your auditor and your insurer expect.</p></div>
-      <div class="spec"><span class="mono">S.06</span><h4>Lifecycle Support</h4><p>Spares strategy, replacement planning, and requalification support across the installed life of your fluid systems.</p></div>
+      <div class="spec"><span class="mono">S.01</span><h4 aria-level="3">Application Engineering</h4><p>Service conditions captured first — pressure, capacity, media, temperature, back-pressure — because the application chooses the valve.</p></div>
+      <div class="spec"><span class="mono">S.02</span><h4 aria-level="3">Relief Valve Supply</h4><p>Field-proven pressure relief valves for industrial, energy, and process service — from qualified manufacturers only.</p></div>
+      <div class="spec"><span class="mono">S.03</span><h4 aria-level="3">Severe-Duty Specification</h4><p>High-pressure, corrosive, and demanding services matched with appropriate materials, trims, and designs.</p></div>
+      <div class="spec"><span class="mono">S.04</span><h4 aria-level="3">Pressure Instrumentation</h4><p>Pressure switches and related instrumentation — the same product family we've delivered to DLA specification.</p></div>
+      <div class="spec"><span class="mono">S.05</span><h4 aria-level="3">Inspection & Documentation</h4><p>Incoming verification and complete documentation packages: certs, materials, test records — the paper trail your auditor and your insurer expect.</p></div>
+      <div class="spec"><span class="mono">S.06</span><h4 aria-level="3">Lifecycle Support</h4><p>Spares strategy, replacement planning, and requalification support across the installed life of your fluid systems.</p></div>
     </div>
   </div>
 </section>
@@ -171,12 +173,12 @@
 <section class="sec-tight">
   <div class="wrap grid-2">
     <div class="rv">
-      <span class="kicker mono" style="color:var(--red);display:flex;align-items:center;gap:.9rem;margin-bottom:1.2rem"><span class="tick"></span>Scope of Work</span>
+      <span class="kicker mono" style="color:var(--red-text);display:flex;align-items:center;gap:.9rem;margin-bottom:1.2rem"><span class="tick"></span>Scope of Work</span>
       <div class="chips"><span>Pressure Relief Valves</span><span>Safety Valves</span><span>Pressure Switches</span><span>Application Datasheets</span><span>Severe-Duty Materials</span><span>Certs & Test Records</span><span>Spares Planning</span><span>Requalification Support</span></div>
       <p class="dom-naics" style="margin-top:1.4rem"><b>NAICS</b> 423420 · 532412</p>
     </div>
     <div class="rv rv-d1">
-      <span class="kicker mono" style="color:var(--red);display:flex;align-items:center;gap:.9rem;margin-bottom:1.2rem"><span class="tick"></span>Adjacent Domains</span>
+      <span class="kicker mono" style="color:var(--red-text);display:flex;align-items:center;gap:.9rem;margin-bottom:1.2rem"><span class="tick"></span>Adjacent Domains</span>
       <div class="c-rows" style="border-top:1px solid var(--line)">
         <a class="c-row" href="industrial.html" data-cursor="VIEW"><span class="mono" style="width:auto">OPTIMIZE</span><span style="font-family:var(--font-d);font-weight:500">Industrial Innovation</span></a>
         <a class="c-row" href="defense.html" data-cursor="VIEW"><span class="mono" style="width:auto">EQUIP</span><span style="font-family:var(--font-d);font-weight:500">Defense Technologies</span></a>
@@ -199,8 +201,9 @@
   </div>
 </section>
 
+</main>
 <footer>
-  <div class="big-word">P CHAK CONSULTING</div>
+  <div aria-hidden="true" class="big-word" data-t="P CHAK CONSULTING"></div>
   <div class="wrap foot-top">
     <div class="foot-brand">
       <a href="index.html" class="brand">
@@ -241,7 +244,7 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=8"></script>
+<script src="assets/site.js?v=9"></script>
 <script src="assets/heroviz.js?v=1" defer></script>
 </body>
 </html>

@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Products — Fluid Control & Technology Supply — P CHAK CONSULTING</title>
-<meta name="description" content="Field-proven pressure relief valves, fluid-control hardware, defense-grade component supply through DLA, and authorized IT hardware from Microsoft, Dell, IBM, and Lenovo.">
+<meta name="description" content="Field-proven pressure relief valves, fluid-control hardware, defense-grade component supply through DLA, and authorized IT hardware from Microsoft, IBM, and Lenovo.">
 <link rel="icon" type="image/png" href="assets/mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=8">
+<link rel="stylesheet" href="assets/site.css?v=9">
 <style>
 .prod-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(3rem,6vw,6rem);align-items:center}
 .prod-copy p{color:var(--mut);margin-bottom:1.3rem;font-size:1.02rem;max-width:54ch}
@@ -17,7 +17,7 @@
 .prod-feats{display:flex;flex-direction:column;margin-top:2.4rem;border-top:1px solid var(--line-dark)}
 .pf{display:flex;gap:1.4rem;align-items:baseline;padding:1.15rem 0;border-bottom:1px solid var(--line-dark);transition:padding-left .35s var(--ease)}
 .pf:hover{padding-left:.7rem}
-.pf .mono{color:var(--red);flex:none}
+.pf .mono{color:var(--red-text);flex:none}
 .pf h4{font-family:var(--font-d);font-size:1rem;font-weight:600;color:var(--paper)}
 .pf span{color:var(--mut);font-size:.86rem;margin-left:auto;text-align:right}
 .prod-visual{position:relative;aspect-ratio:.92;display:flex;align-items:center;justify-content:center}
@@ -26,7 +26,7 @@
 .spec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
 .spec{background:var(--ink);padding:2rem 1.8rem;transition:background .4s}
 .spec:hover{background:var(--ink-3)}
-.spec .mono{color:var(--red);display:block;margin-bottom:.8rem}
+.spec .mono{color:var(--red-text);display:block;margin-bottom:.8rem}
 .spec h4{font-family:var(--font-d);font-size:1.08rem;font-weight:600;margin-bottom:.5rem}
 .spec p{font-size:.86rem;color:var(--mut)}
 .supply-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
@@ -39,8 +39,9 @@
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<nav class="nav" id="nav">
+<nav aria-label="Main" class="nav" id="nav">
   <div class="wrap nav-inner">
     <a href="index.html" class="brand" aria-label="P Chak Consulting home">
       <img src="assets/mark.png" alt="" width="38" height="38">
@@ -68,6 +69,7 @@
   <a href="contracting.html"><span>Contracting</span><span class="mono">06</span></a>
   <a href="contact.html"><span>Contact</span><span class="mono">07</span></a>
 </div>
+<main id="main" tabindex="-1">
 
 <header class="page-hero">
   <div class="ph-bg"></div><div class="ph-grid"></div>
@@ -79,7 +81,7 @@
     <div class="ph-meta rv rv-d3">
       <div><span class="mono">Product Focus</span><strong>Fluid Control · Components · IT</strong></div>
       <div><span class="mono">Defense Channel</span><strong>DLA Land and Maritime</strong></div>
-      <div><span class="mono">IT Partners</span><strong>Microsoft · Dell · IBM · Lenovo · Motorola · Cisco</strong></div>
+      <div><span class="mono">IT Partners</span><strong>Microsoft · IBM · Lenovo · Motorola · Cisco</strong></div>
     </div>
     <span class="ph-num">03</span>
   </div>
@@ -98,10 +100,10 @@
         <p style="margin-top:1.6rem">P CHAK CONSULTING supplies <strong>field-proven pressure-relief valves and fluid-control solutions</strong> engineered for demanding industrial, energy, and process applications — where a single failure point is one too many.</p>
         <p>Every unit we deliver is selected and specified against your actual operating conditions: pressure class, media, temperature envelope, and duty cycle. Nothing generic, nothing assumed.</p>
         <div class="prod-feats">
-          <div class="pf"><span class="mono">F.01</span><h4>Application Engineering</h4><span>Sized to your service conditions</span></div>
-          <div class="pf"><span class="mono">F.02</span><h4>Demanding Environments</h4><span>High-pressure & severe duty</span></div>
-          <div class="pf"><span class="mono">F.03</span><h4>Quality Assured</h4><span>Inspected & documented</span></div>
-          <div class="pf"><span class="mono">F.04</span><h4>Lifecycle Support</h4><span>Spec → supply → sustainment</span></div>
+          <div class="pf"><span class="mono">F.01</span><h4 aria-level="3">Application Engineering</h4><span>Sized to your service conditions</span></div>
+          <div class="pf"><span class="mono">F.02</span><h4 aria-level="3">Demanding Environments</h4><span>High-pressure & severe duty</span></div>
+          <div class="pf"><span class="mono">F.03</span><h4 aria-level="3">Quality Assured</h4><span>Inspected & documented</span></div>
+          <div class="pf"><span class="mono">F.04</span><h4 aria-level="3">Lifecycle Support</h4><span>Spec → supply → sustainment</span></div>
         </div>
       </div>
       <div class="prod-visual rv rv-d2" data-parallax="0.06">
@@ -151,27 +153,27 @@
     <div class="spec-grid rv">
       <a class="spec" href="prv-spring.html" data-cursor="OPEN" style="display:block">
         <span class="mono">LINE 01 · INTERACTIVE LAB</span>
-        <h4>Spring-Loaded Relief Valves →</h4>
+        <h4 aria-level="3">Spring-Loaded Relief Valves →</h4>
         <p>Operate a live PRV simulator — pop action, full lift, and blowdown hysteresis — plus API 526 orifice tables and ASME tolerances.</p>
       </a>
       <a class="spec" href="prv-pilot.html" data-cursor="OPEN" style="display:block">
         <span class="mono">LINE 02 · INTERACTIVE LAB</span>
-        <h4>Pilot-Operated Relief Valves →</h4>
+        <h4 aria-level="3">Pilot-Operated Relief Valves →</h4>
         <p>Watch dome loading grip the seat tighter as pressure rises — until the pilot trips. Seat-tightness, back-pressure immunity, honest trade-offs.</p>
       </a>
       <a class="spec" href="pressure-switches.html" data-cursor="OPEN" style="display:block">
         <span class="mono">LINE 03 · DLA-DELIVERED</span>
-        <h4>Pressure Switches →</h4>
+        <h4 aria-level="3">Pressure Switches →</h4>
         <p>The decision-making instrument we've delivered to DLA spec — with a live trip/reset simulator and adjustable deadband.</p>
       </a>
       <a class="spec" href="mil-spec-hardware.html" data-cursor="OPEN" style="display:block">
         <span class="mono">LINE 04 · DLA-DELIVERED</span>
-        <h4>Mil-Spec Hardware →</h4>
+        <h4 aria-level="3">Mil-Spec Hardware →</h4>
         <p>NSNs, QPLs, MIL-STD packaging, counterfeit defense — the full conformance discipline, plus a working-load-limit lab. Backed by our delivered strap award.</p>
       </a>
       <a class="spec" href="it-hardware.html" data-cursor="OPEN" style="display:block">
-        <span class="mono">LINE 05 · SIX AUTHORIZED PARTNERS</span>
-        <h4>Enterprise & Rugged IT →</h4>
+        <span class="mono">LINE 05 · FIVE AUTHORIZED PARTNERS</span>
+        <h4 aria-level="3">Enterprise & Rugged IT →</h4>
         <p>Authorized-channel hardware with TAA-verified quoting, lifecycle awareness, and a live deployment planner for ports, PoE, and rack space.</p>
       </a>
     </div>
@@ -189,12 +191,12 @@
       <span class="mono" style="color:var(--mut);max-width:30ch;line-height:1.8">Every order engineered against real operating conditions</span>
     </div>
     <div class="spec-grid rv">
-      <div class="spec"><span class="mono">STEP 01</span><h4>Service Conditions</h4><p>Pressure class, media chemistry, temperature envelope, and duty cycle captured before anything is quoted.</p></div>
-      <div class="spec"><span class="mono">STEP 02</span><h4>Selection & Sizing</h4><p>Valve type, trim, and set pressure matched to the application — with margins that respect your safety case.</p></div>
-      <div class="spec"><span class="mono">STEP 03</span><h4>Sourcing</h4><p>Qualified manufacturers only. We buy on specification and provenance, never on price alone.</p></div>
-      <div class="spec"><span class="mono">STEP 04</span><h4>Inspection</h4><p>Incoming verification against the spec — dimensions, ratings, markings, and certificates.</p></div>
-      <div class="spec"><span class="mono">STEP 05</span><h4>Documentation</h4><p>Full paper trail delivered with the hardware: test certs, material traceability, compliance records.</p></div>
-      <div class="spec"><span class="mono">STEP 06</span><h4>Lifecycle Support</h4><p>Replacement planning, spares strategy, and requalification support across the installed life.</p></div>
+      <div class="spec"><span class="mono">STEP 01</span><h4 aria-level="3">Service Conditions</h4><p>Pressure class, media chemistry, temperature envelope, and duty cycle captured before anything is quoted.</p></div>
+      <div class="spec"><span class="mono">STEP 02</span><h4 aria-level="3">Selection & Sizing</h4><p>Valve type, trim, and set pressure matched to the application — with margins that respect your safety case.</p></div>
+      <div class="spec"><span class="mono">STEP 03</span><h4 aria-level="3">Sourcing</h4><p>Qualified manufacturers only. We buy on specification and provenance, never on price alone.</p></div>
+      <div class="spec"><span class="mono">STEP 04</span><h4 aria-level="3">Inspection</h4><p>Incoming verification against the spec — dimensions, ratings, markings, and certificates.</p></div>
+      <div class="spec"><span class="mono">STEP 05</span><h4 aria-level="3">Documentation</h4><p>Full paper trail delivered with the hardware: test certs, material traceability, compliance records.</p></div>
+      <div class="spec"><span class="mono">STEP 06</span><h4 aria-level="3">Lifecycle Support</h4><p>Replacement planning, spares strategy, and requalification support across the installed life.</p></div>
     </div>
   </div>
 </section>
@@ -221,7 +223,7 @@
         <h3><span class="sq"></span>Authorized IT Hardware</h3>
         <p>Enterprise technology supplied through authorized partner channels — genuine product, warranty-backed, procurement-friendly. Workstations, servers, storage, peripherals, and software licensing for government and commercial buyers.</p>
         <div class="chips">
-          <span>Microsoft</span><span>Dell</span><span>IBM</span><span>Lenovo</span><span>Motorola</span><span>Cisco</span>
+          <span>Microsoft</span><span>IBM</span><span>Lenovo</span><span>Motorola</span><span>Cisco</span>
           <span>Workstations & Servers</span><span>Software Licensing</span><span>Peripherals & AV</span>
         </div>
       </div>
@@ -235,7 +237,6 @@
     <span class="mono">Authorized Partners</span>
     <div class="partner-logos">
       <img src="assets/Microsoft_logo.svg.png" alt="Microsoft">
-      <img src="assets/Dell_Logo.png" alt="Dell">
       <img src="assets/IBM_logo.svg.png" alt="IBM">
       <img src="assets/Lenovo_Global_Corporate_Logo.png" alt="Lenovo">
       <img src="assets/Motorola_logo.svg" alt="Motorola">
@@ -257,8 +258,9 @@
   </div>
 </section>
 
+</main>
 <footer>
-  <div class="big-word">P CHAK CONSULTING</div>
+  <div aria-hidden="true" class="big-word" data-t="P CHAK CONSULTING"></div>
   <div class="wrap foot-top">
     <div class="foot-brand">
       <a href="index.html" class="brand">
@@ -299,7 +301,7 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=8"></script>
+<script src="assets/site.js?v=9"></script>
 <script src="assets/heroviz.js?v=1" defer></script>
 </body>
 </html>

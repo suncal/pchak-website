@@ -292,3 +292,19 @@ if(pre){
   }
 }
 })();
+
+/* ---------- accessibility: menu state, Escape key, pause button ---------- */
+(function(){
+const burger = document.querySelector('.burger'), mmenu = document.querySelector('.mobile-menu');
+if(burger && mmenu){
+  mmenu.id = 'mobile-menu'; burger.setAttribute('aria-controls','mobile-menu');
+  const sync = ()=> burger.setAttribute('aria-expanded', String(mmenu.classList.contains('open')));
+  new MutationObserver(sync).observe(mmenu,{attributes:true,attributeFilter:['class']}); sync();
+  document.addEventListener('keydown', e=>{ if(e.key==='Escape' && mmenu.classList.contains('open')){ burger.click(); burger.focus(); } });
+}
+document.querySelectorAll('.marquee').forEach(m=>{
+  const b = document.createElement('button'); b.type='button'; b.className='marquee-pause'; b.textContent='Pause'; b.setAttribute('aria-label','Pause scrolling text');
+  b.addEventListener('click', ()=>{ const p=m.classList.toggle('paused'); b.textContent=p?'Play':'Pause'; b.setAttribute('aria-label',(p?'Play':'Pause')+' scrolling text'); });
+  m.appendChild(b);
+});
+})();

@@ -9,13 +9,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=8">
+<link rel="stylesheet" href="assets/site.css?v=9">
 <style>
 .quality-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(3rem,6vw,6rem);align-items:center}
 .gate{display:grid;grid-template-columns:110px 1fr;gap:2rem;padding:2rem 0;border-bottom:1px solid var(--line);align-items:start}
 .gate:last-child{border-bottom:none}
 .gate .g-num{font-family:var(--font-d);font-weight:700;font-size:2.6rem;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(11,15,23,.3);transition:all .4s}
-.gate:hover .g-num{color:var(--red);-webkit-text-stroke-color:var(--red)}
+.gate:hover .g-num{color:var(--red-text);-webkit-text-stroke-color:var(--red)}
 .gate h3{font-family:var(--font-d);font-size:1.3rem;font-weight:600;margin-bottom:.5rem}
 .gate p{color:var(--mut);max-width:62ch}
 .gate .chips{margin-top:1rem}
@@ -23,8 +23,9 @@
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<nav class="nav" id="nav">
+<nav aria-label="Main" class="nav" id="nav">
   <div class="wrap nav-inner">
     <a href="index.html" class="brand" aria-label="P Chak Consulting home">
       <img src="assets/mark.png" alt="" width="38" height="38">
@@ -52,6 +53,7 @@
   <a href="contracting.html"><span>Contracting</span><span class="mono">06</span></a>
   <a href="contact.html"><span>Contact</span><span class="mono">07</span></a>
 </div>
+<main id="main" tabindex="-1">
 
 <header class="page-hero">
   <div class="ph-bg"></div><div class="ph-grid"></div>
@@ -90,7 +92,7 @@
       </div>
     </div>
     <div>
-      <div class="kicker mono rv" style="color:var(--red);display:flex;align-items:center;gap:.9rem;margin-bottom:1.2rem"><span class="tick"></span>01 — The Commitments</div>
+      <div class="kicker mono rv" style="color:var(--red-text);display:flex;align-items:center;gap:.9rem;margin-bottom:1.2rem"><span class="tick"></span>01 — The Commitments</div>
       <h2 class="title rv">Four commitments.<br><em>No exceptions.</em></h2>
       <div class="q-points rv rv-d2" style="margin-top:2.4rem">
         <div class="q-point"><span class="chk"><svg viewBox="0 0 12 12"><path d="M1.5 6.5l3 3 6-7"/></svg></span>Documented quality management across every engagement</div>
@@ -153,8 +155,9 @@
   </div>
 </section>
 
+</main>
 <footer>
-  <div class="big-word">P CHAK CONSULTING</div>
+  <div aria-hidden="true" class="big-word" data-t="P CHAK CONSULTING"></div>
   <div class="wrap foot-top">
     <div class="foot-brand">
       <a href="index.html" class="brand">
@@ -195,7 +198,7 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=8"></script>
+<script src="assets/site.js?v=9"></script>
 <script src="assets/heroviz.js?v=1" defer></script>
 </body>
 </html>
